@@ -1,0 +1,6 @@
+{
+  "name": "کافه",
+  "description": "تجربه‌ای لمس‌شدنی از کتاب جلدسخت سه‌بعدی، برشته‌کاری تخصصی و دم‌آوری دستی قهوه در کافه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
